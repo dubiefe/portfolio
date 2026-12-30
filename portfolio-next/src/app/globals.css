@@ -27,12 +27,29 @@ main {
   width: 100%;
 }
 
+.separator {
+    border: none;
+    border-radius: 2vh;
+    background-color: var(--classic);
+}
+
+.vertical {
+  height: 20vh;
+  margin: 0;
+  width: 0.4vh;
+}
+
+.horizontal {
+  height: 0.4vh;
+  margin: 2vh 3vh;
+}
+
 .button {
     border-radius: 1vh;
     color: var(--text-light);
     background-color: var(--classic);
     border: 3px solid #fdb03c;
-    box-shadow: 0.5vh 0.5vh var(--classic);
+    box-shadow: 0.5vh 0.5vh #fdb03c;
     cursor: pointer;
     margin-bottom: 0.5vh;
     margin-right: 0.5vh;

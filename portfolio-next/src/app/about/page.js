@@ -30,8 +30,7 @@ export default function Home() {
         <div>
             <h1>Émilie Dubief - Étudiante en Informatique</h1>
             <div>
-                <p>Je suis une étudiante en informatique depuis trois ans à l'IUT2 de Grenoble, actuellement en ERASMUS à l'U-Tad près de 
-                    Madrid. </p>
+                <p>Je suis une étudiante en informatique actuellement en première année à L'ENSIMAG, précédemment à l'IUT2 de Grenoble.</p>
                 <p>J'aimerais devenir développeuse puisque je m'épanouis dans mes études, notamment dans les cours de programmation. 
                     C'est un métier qui m'intéresse aussi pour sa polyvalence. En effet, il offre la possibilité de travailler avec des 
                     clients tous plus différents les uns que les autres, cela me permettrait de découvrir d'autres secteurs d'activité et 
@@ -47,18 +46,18 @@ export default function Home() {
             </div>
         </div>
       </div>
-      <hr/>
+      <hr className="separator horizontal"/>
       <div className="languages_container">
-        <h1>Langues Parlées</h1>
+        <h1>Langues parlées</h1>
         <div>
             {languages && languages.map(item => {
                 return <Detailed_Item key={item.title} img={item.img} title={item.title} nivel={item.nivel} text={item.text}/>
             })}
         </div>
       </div>
-      <hr/>
+      <hr className="separator horizontal"/>
       <div className="interests_container">
-        <h1>Mes centres d'intérêts</h1>
+        <h1>Centres d'intérêts</h1>
         <div>
             {interests && interests.map(item => {
                 return <Detailed_Item key={item.title} img={item.img} title={item.title} text={item.text}/>

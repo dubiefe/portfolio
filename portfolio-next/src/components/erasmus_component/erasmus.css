@@ -1,0 +1,9 @@
+.erasmus_container {
+    display: flex;
+    gap: 2vh;
+}
+
+.erasmus_container .video iframe {
+    width: 336px;
+    height: 189px;
+}

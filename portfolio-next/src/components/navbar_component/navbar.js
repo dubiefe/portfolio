@@ -14,7 +14,7 @@ export default function Navbar() {
         <Link href="/about" className='button'>
             A propos
         </Link>
-        <Link href="/studies" className='button'>
+        <Link href="/curriculum" className='button'>
             Parcours
         </Link>
         <Link href="/commitment" className='button'>
